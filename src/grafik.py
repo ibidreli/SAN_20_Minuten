@@ -8,6 +8,7 @@ Grafiken und Netzzeichnungen dieselbe Farbe (`RESSORT_FARBEN`).
 import math
 from collections import Counter
 
+import matplotlib.colors as mcolors
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mticker
 import networkx as nx
@@ -98,11 +99,15 @@ def netz_zeichnen(
     hervorheben: str | None = None,
     legende_titel: str | None = None,
     namen: dict | None = None,
+    gephi=None,
 ):
     """Zeichnet die `top` stärksten Knoten (gewichteter Grad).
 
     Knotengrösse = Stärke, Farbe = kategorisches Attribut, Kantenbreite =
     Gewicht. Beschriftet werden die `beschriftung` stärksten Knoten.
+    `namen` übersetzt Kategorien für die Legende (z. B. Community-Nummer ->
+    stärkste Keywords). Mit `gephi=<Pfad ohne Endung>` wird dasselbe Teilnetz
+    zusätzlich als GEXF gespeichert, mit gleichen Farben, Grössen und Positionen.
     """
     if ax is None:
         _, ax = plt.subplots(figsize=(11, 8.5))
@@ -163,7 +168,40 @@ def netz_zeichnen(
             )
         ax.legend(handles=legende, title=legende_titel or farbe, loc="upper left", bbox_to_anchor=(1, 1))
     ax.set_title(titel or "Stärkste Knoten")
+    if gephi:
+        _gephi_schreiben(sub, pos, staerke, knotenfarben, gephi, farbe=farbe, namen=namen, hervorheben=hervorheben)
     return ax
+
+
+def _gephi_schreiben(sub, pos, staerke, knotenfarben, pfad, *, farbe=None, namen=None, hervorheben=None):
+    """Speichert das gezeichnete Teilnetz als GEXF für Gephi.
+
+    Farbe, Grösse und Position stehen als viz-Attribute in der Datei. Gephi
+    übernimmt sie beim Import, das Bild sieht also zuerst gleich aus wie im
+    Notebook und lässt sich dann in Gephi weiter bearbeiten.
+    """
+    import netzwerk as nw  # erst hier, damit grafik.py auch ohne netzwerk.py läuft
+
+    export = sub.copy()
+    max_s = max(staerke[k] for k in sub) or 1
+    for k, f in zip(sub, knotenfarben):
+        if k == hervorheben:
+            f = AKZENT
+        r, g, b = (round(255 * x) for x in mcolors.to_rgb(f))
+        x, y = pos[k]
+        attr = export.nodes[k]
+        attr["staerke"] = round(float(staerke[k]), 3)
+        if farbe and namen:
+            attr[f"{farbe}_name"] = str(namen.get(attr.get(farbe), attr.get(farbe)))
+        attr["viz"] = {
+            "color": {"r": r, "g": g, "b": b, "a": 1.0},
+            # Gephi-Grösse ist ein Durchmesser, matplotlib zeichnet Flächen: deshalb die Wurzel
+            "size": round(4 + 46 * math.sqrt(staerke[k] / max_s), 2),
+            "position": {"x": round(float(x) * 1000, 2), "y": round(float(y) * 1000, 2), "z": 0.0},
+        }
+    dateien = nw.exportieren(export, pfad, csv=False)
+    print(f"Für Gephi gespeichert: {dateien[0]}")
+    return dateien
 
 
 def balken(

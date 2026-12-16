@@ -236,7 +236,7 @@ Arbeit.
 |---|---|
 | `daten.py` | lädt die Tabellen als DataFrames (nur lesend, auch während eines Crawls); Jahr/Monat in Schweizer Zeit, Reaktionen vor Juni 2020 fehlend, `hauptressort` (elf Hauptressorts, Rest „andere“) |
 | `netzwerk.py` | Projektionen (Kookkurrenz, Newman, Salton), Keyword-, Co-Autoren- und Autoren-Themennetz, Backbone, Kennzahlen, Zentralitäten, Communities, Assortativität mit Permutationstest, Nullmodell, Link Prediction, Export (GEXF + CSV) |
-| `grafik.py` | einheitlicher Stil (`grafik.stil()`), feste Ressortfarben, Netzzeichnung, Balken, Heatmaps, Permutationstest |
+| `grafik.py` | einheitlicher Stil (`grafik.stil()`), feste Ressortfarben, Netzzeichnung (mit `gephi=` zusätzlich als GEXF mit gleichen Farben, Grössen und Positionen nach `Graphen/gephi/`), Balken, Heatmaps, Permutationstest |
 | `01_eda.ipynb` | Datenqualität, Verteilungen, Plausibilitätsstichprobe, Vergleich mit der alten CSV, Massnahmen |
 | `02_keyword_netz.ipynb` | Themennetz, H1–H3 |
 | `03_autoren_netz.ipynb` | Co-Autorschaft, thematische Nähe, Reaktionen nach Thema, H4 |

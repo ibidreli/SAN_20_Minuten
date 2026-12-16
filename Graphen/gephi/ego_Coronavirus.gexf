@@ -1,0 +1,1933 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-01">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="9" title="anzahl" type="long" />
+      <attribute id="10" title="newman" type="double" />
+      <attribute id="11" title="salton" type="double" />
+      <attribute id="12" title="distanz" type="double" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="df" type="long" />
+      <attribute id="1" title="erstes_jahr" type="long" />
+      <attribute id="2" title="ressort" type="string" />
+      <attribute id="3" title="ressort_anteil" type="double" />
+      <attribute id="4" title="likes_median" type="double" />
+      <attribute id="5" title="kommentare_median" type="double" />
+      <attribute id="6" title="typ" type="string" />
+      <attribute id="7" title="community" type="long" />
+      <attribute id="8" title="staerke" type="double" />
+    </attributes>
+    <nodes>
+      <node id="Donald Trump" label="Donald Trump">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="40.73" />
+        <viz:position x="212.03" y="239.63" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="2808" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.791" />
+          <attvalue for="4" value="627.5" />
+          <attvalue for="5" value="73.0" />
+          <attvalue for="6" value="PER" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="81.712" />
+        </attvalues>
+      </node>
+      <node id="Coronavir" label="Coronavir">
+        <viz:color r="201" g="162" b="39" a="1.0" />
+        <viz:size value="13.07" />
+        <viz:position x="1000.0" y="-501.86" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Wissen" />
+          <attvalue for="3" value="0.542" />
+          <attvalue for="4" value="1429.0" />
+          <attvalue for="5" value="114.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="4.983" />
+        </attvalues>
+      </node>
+      <node id="Kind" label="Kind">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="29.01" />
+        <viz:position x="-304.37" y="273.7" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="1539" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.24" />
+          <attvalue for="4" value="626.0" />
+          <attvalue for="5" value="51.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="5" />
+          <attvalue for="8" value="37.89" />
+        </attvalues>
+      </node>
+      <node id="China" label="China">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="40.86" />
+        <viz:position x="71.15" y="162.4" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="1076" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.561" />
+          <attvalue for="4" value="334.5" />
+          <attvalue for="5" value="34.0" />
+          <attvalue for="6" value="LOC" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="82.314" />
+        </attvalues>
+      </node>
+      <node id="Ansteckung" label="Ansteckung">
+        <viz:color r="240" g="140" b="30" a="1.0" />
+        <viz:size value="17.54" />
+        <viz:position x="435.72" y="267.06" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="86" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Schweiz" />
+          <attvalue for="3" value="0.302" />
+          <attvalue for="4" value="1157.5" />
+          <attvalue for="5" value="96.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="11.112" />
+        </attvalues>
+      </node>
+      <node id="Impfstoff" label="Impfstoff">
+        <viz:color r="91" g="91" b="91" a="1.0" />
+        <viz:size value="31.46" />
+        <viz:position x="-189.95" y="-255.65" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="326" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Coronavirus" />
+          <attvalue for="3" value="0.337" />
+          <attvalue for="4" value="962.0" />
+          <attvalue for="5" value="99.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="45.69" />
+        </attvalues>
+      </node>
+      <node id="Coronavirus" label="Coronavirus">
+        <viz:color r="214" g="39" b="40" a="1.0" />
+        <viz:size value="50.0" />
+        <viz:position x="57.5" y="-19.7" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="596" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.284" />
+          <attvalue for="4" value="828.0" />
+          <attvalue for="5" value="73.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="128.188" />
+        </attvalues>
+      </node>
+      <node id="Wuhan" label="Wuhan">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="24.38" />
+        <viz:position x="616.46" y="66.33" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="96" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.51" />
+          <attvalue for="4" value="1090.0" />
+          <attvalue for="5" value="50.0" />
+          <attvalue for="6" value="LOC" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="25.157" />
+        </attvalues>
+      </node>
+      <node id="Brasilien" label="Brasilien">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="20.77" />
+        <viz:position x="-506.83" y="-177.01" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="407" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.553" />
+          <attvalue for="4" value="364.5" />
+          <attvalue for="5" value="15.0" />
+          <attvalue for="6" value="LOC" />
+          <attvalue for="7" value="3" />
+          <attvalue for="8" value="17.036" />
+        </attvalues>
+      </node>
+      <node id="Quarantäne" label="Quarantäne">
+        <viz:color r="240" g="140" b="30" a="1.0" />
+        <viz:size value="31.05" />
+        <viz:position x="-107.18" y="294.55" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="532" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Schweiz" />
+          <attvalue for="3" value="0.295" />
+          <attvalue for="4" value="945.0" />
+          <attvalue for="5" value="99.5" />
+          <attvalue for="6" value="LOC" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="44.343" />
+        </attvalues>
+      </node>
+      <node id="Antikörper" label="Antikörper">
+        <viz:color r="201" g="162" b="39" a="1.0" />
+        <viz:size value="19.84" />
+        <viz:position x="95.4" y="-757.59" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="60" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Wissen" />
+          <attvalue for="3" value="0.45" />
+          <attvalue for="4" value="851.5" />
+          <attvalue for="5" value="39.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="15.202" />
+        </attvalues>
+      </node>
+      <node id="BAG" label="BAG">
+        <viz:color r="240" g="140" b="30" a="1.0" />
+        <viz:size value="31.03" />
+        <viz:position x="-368.25" y="12.26" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="436" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Schweiz" />
+          <attvalue for="3" value="0.69" />
+          <attvalue for="4" value="1848.0" />
+          <attvalue for="5" value="221.0" />
+          <attvalue for="6" value="ORG" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="44.255" />
+        </attvalues>
+      </node>
+      <node id="Sars-CoV-2" label="Sars-CoV-2">
+        <viz:color r="201" g="162" b="39" a="1.0" />
+        <viz:size value="25.76" />
+        <viz:position x="372.1" y="-262.45" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="118" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Wissen" />
+          <attvalue for="3" value="0.593" />
+          <attvalue for="4" value="1642.0" />
+          <attvalue for="5" value="158.0" />
+          <attvalue for="6" value="PER" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="28.688" />
+        </attvalues>
+      </node>
+      <node id="Impfung" label="Impfung">
+        <viz:color r="240" g="140" b="30" a="1.0" />
+        <viz:size value="30.28" />
+        <viz:position x="-370.19" y="-331.91" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="359" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Schweiz" />
+          <attvalue for="3" value="0.32" />
+          <attvalue for="4" value="1289.0" />
+          <attvalue for="5" value="172.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="41.829" />
+        </attvalues>
+      </node>
+      <node id="Covid-19" label="Covid-19">
+        <viz:color r="201" g="162" b="39" a="1.0" />
+        <viz:size value="25.71" />
+        <viz:position x="-192.99" y="-483.03" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="168" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Wissen" />
+          <attvalue for="3" value="0.22" />
+          <attvalue for="4" value="995.0" />
+          <attvalue for="5" value="57.0" />
+          <attvalue for="6" value="LOC" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="28.548" />
+        </attvalues>
+      </node>
+      <node id="Alltag" label="Alltag">
+        <viz:color r="240" g="140" b="30" a="1.0" />
+        <viz:size value="19.29" />
+        <viz:position x="-237.65" y="779.3" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="193" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Schweiz" />
+          <attvalue for="3" value="0.259" />
+          <attvalue for="4" value="381.0" />
+          <attvalue for="5" value="24.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="14.171" />
+        </attvalues>
+      </node>
+      <node id="Infektion" label="Infektion">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="24.07" />
+        <viz:position x="92.44" y="-460.17" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="148" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.331" />
+          <attvalue for="4" value="811.5" />
+          <attvalue for="5" value="66.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="24.412" />
+        </attvalues>
+      </node>
+      <node id="USA" label="USA">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="43.83" />
+        <viz:position x="-196.64" y="-20.35" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="1375" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.654" />
+          <attvalue for="4" value="420.0" />
+          <attvalue for="5" value="45.0" />
+          <attvalue for="6" value="LOC" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="96.093" />
+        </attvalues>
+      </node>
+      <node id="WHO" label="WHO">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="30.36" />
+        <viz:position x="159.28" y="-243.73" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="258" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.43" />
+          <attvalue for="4" value="849.0" />
+          <attvalue for="5" value="54.0" />
+          <attvalue for="6" value="ORG" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="42.105" />
+        </attvalues>
+      </node>
+      <node id="Schweiz" label="Schweiz">
+        <viz:color r="240" g="140" b="30" a="1.0" />
+        <viz:size value="39.17" />
+        <viz:position x="-410.56" y="170.21" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="2102" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Schweiz" />
+          <attvalue for="3" value="0.41" />
+          <attvalue for="4" value="676.0" />
+          <attvalue for="5" value="92.0" />
+          <attvalue for="6" value="LOC" />
+          <attvalue for="7" value="4" />
+          <attvalue for="8" value="74.931" />
+        </attvalues>
+      </node>
+      <node id="Grossbritannien" label="Grossbritannien">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="24.37" />
+        <viz:position x="-16.32" y="394.55" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="509" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.55" />
+          <attvalue for="4" value="468.0" />
+          <attvalue for="5" value="29.0" />
+          <attvalue for="6" value="LOC" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="25.133" />
+        </attvalues>
+      </node>
+      <node id="Maske" label="Maske">
+        <viz:color r="240" g="140" b="30" a="1.0" />
+        <viz:size value="20.74" />
+        <viz:position x="177.73" y="533.79" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="431" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Schweiz" />
+          <attvalue for="3" value="0.32" />
+          <attvalue for="4" value="1298.0" />
+          <attvalue for="5" value="95.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="16.969" />
+        </attvalues>
+      </node>
+      <node id="Studie" label="Studie">
+        <viz:color r="224" g="82" b="156" a="1.0" />
+        <viz:size value="28.88" />
+        <viz:position x="-34.64" y="-206.86" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="702" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Lifestyle" />
+          <attvalue for="3" value="0.254" />
+          <attvalue for="4" value="402.0" />
+          <attvalue for="5" value="38.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="37.512" />
+        </attvalues>
+      </node>
+      <node id="Bundesrat" label="Bundesrat">
+        <viz:color r="240" g="140" b="30" a="1.0" />
+        <viz:size value="23.72" />
+        <viz:position x="-451.57" y="465.58" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="884" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Schweiz" />
+          <attvalue for="3" value="0.838" />
+          <attvalue for="4" value="1201.5" />
+          <attvalue for="5" value="201.0" />
+          <attvalue for="6" value="THEMA" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="23.569" />
+        </attvalues>
+      </node>
+      <node id="Corona" label="Corona">
+        <viz:color r="240" g="140" b="30" a="1.0" />
+        <viz:size value="35.49" />
+        <viz:position x="-114.52" y="97.62" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="670" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Schweiz" />
+          <attvalue for="3" value="0.27" />
+          <attvalue for="4" value="719.5" />
+          <attvalue for="5" value="62.0" />
+          <attvalue for="6" value="PER" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="60.079" />
+        </attvalues>
+      </node>
+      <node id="Virus" label="Virus">
+        <viz:color r="229" g="65" b="59" a="1.0" />
+        <viz:size value="34.53" />
+        <viz:position x="211.87" y="-36.68" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="275" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="Ausland" />
+          <attvalue for="3" value="0.262" />
+          <attvalue for="4" value="882.0" />
+          <attvalue for="5" value="47.5" />
+          <attvalue for="6" value="MISC" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="56.474" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Donald Trump" target="Coronavirus" id="0" weight="3.516666666666667">
+        <attvalues>
+          <attvalue for="9" value="13" />
+          <attvalue for="10" value="3.516666666666667" />
+          <attvalue for="11" value="0.01004897280012037" />
+          <attvalue for="12" value="0.2843601895734597" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Quarantäne" id="1" weight="0.9166666666666666">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.9166666666666666" />
+          <attvalue for="11" value="0.0024545217614249538" />
+          <attvalue for="12" value="1.090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="China" id="2" weight="13.519047619047617">
+        <attvalues>
+          <attvalue for="9" value="56" />
+          <attvalue for="10" value="13.519047619047617" />
+          <attvalue for="11" value="0.032216869625776946" />
+          <attvalue for="12" value="0.07396970764353647" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="USA" id="3" weight="40.86190476190478">
+        <attvalues>
+          <attvalue for="9" value="166" />
+          <attvalue for="10" value="40.86190476190478" />
+          <attvalue for="11" value="0.08448083295642353" />
+          <attvalue for="12" value="0.024472672182729274" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Bundesrat" id="4" weight="1.0999999999999999">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.0999999999999999" />
+          <attvalue for="11" value="0.0031735498172329305" />
+          <attvalue for="12" value="0.9090909090909092" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Schweiz" id="5" weight="11.126190476190477">
+        <attvalues>
+          <attvalue for="9" value="38" />
+          <attvalue for="10" value="11.126190476190477" />
+          <attvalue for="11" value="0.01564115029079164" />
+          <attvalue for="12" value="0.08987802268350097" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Infektion" id="6" weight="0.5595238095238095">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.5595238095238095" />
+          <attvalue for="11" value="0.004653629944062126" />
+          <attvalue for="12" value="1.7872340425531914" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Virus" id="7" weight="1.2166666666666666">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.2166666666666666" />
+          <attvalue for="11" value="0.006827887419989189" />
+          <attvalue for="12" value="0.8219178082191781" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Sars-CoV-2" id="8" weight="0.7595238095238095">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.7595238095238095" />
+          <attvalue for="11" value="0.0069489699870847205" />
+          <attvalue for="12" value="1.316614420062696" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Grossbritannien" id="9" weight="0.8523809523809524">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0.8523809523809524" />
+          <attvalue for="11" value="0.004182274764592818" />
+          <attvalue for="12" value="1.1731843575418994" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Impfstoff" id="10" weight="1.633333333333333">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.633333333333333" />
+          <attvalue for="11" value="0.006271102490255669" />
+          <attvalue for="12" value="0.6122448979591838" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Maske" id="11" weight="1.8166666666666667">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.8166666666666667" />
+          <attvalue for="11" value="0.006362984322618568" />
+          <attvalue for="12" value="0.5504587155963303" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="WHO" id="12" weight="2.8499999999999996">
+        <attvalues>
+          <attvalue for="9" value="11" />
+          <attvalue for="10" value="2.8499999999999996" />
+          <attvalue for="11" value="0.012923622996710972" />
+          <attvalue for="12" value="0.3508771929824562" />
+        </attvalues>
+      </edge>
+      <edge source="Donald Trump" target="Wuhan" id="13" weight="0.9833333333333334">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.9833333333333334" />
+          <attvalue for="11" value="0.007704169392017071" />
+          <attvalue for="12" value="1.0169491525423728" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavir" target="Coronavirus" id="14" weight="2.9000000000000004">
+        <attvalues>
+          <attvalue for="9" value="8" />
+          <attvalue for="10" value="2.9000000000000004" />
+          <attvalue for="11" value="0.06689000620906511" />
+          <attvalue for="12" value="0.3448275862068965" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavir" target="Sars-CoV-2" id="15" weight="2.083333333333333">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="2.083333333333333" />
+          <attvalue for="11" value="0.09395575350035361" />
+          <attvalue for="12" value="0.4800000000000001" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Quarantäne" id="16" weight="2.3000000000000003">
+        <attvalues>
+          <attvalue for="9" value="9" />
+          <attvalue for="10" value="2.3000000000000003" />
+          <attvalue for="11" value="0.009946433500242822" />
+          <attvalue for="12" value="0.4347826086956521" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Virus" id="17" weight="0.9833333333333334">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.9833333333333334" />
+          <attvalue for="11" value="0.006148573012142886" />
+          <attvalue for="12" value="1.0169491525423728" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="BAG" id="18" weight="2.3166666666666664">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="2.3166666666666664" />
+          <attvalue for="11" value="0.008545460783398174" />
+          <attvalue for="12" value="0.43165467625899284" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="China" id="19" weight="0.8666666666666667">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.8666666666666667" />
+          <attvalue for="11" value="0.003108383147758017" />
+          <attvalue for="12" value="1.1538461538461537" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Ansteckung" id="20" weight="0.7333333333333334">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.7333333333333334" />
+          <attvalue for="11" value="0.010994904355450965" />
+          <attvalue for="12" value="1.3636363636363635" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="USA" id="21" weight="1.3261904761904761">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.3261904761904761" />
+          <attvalue for="11" value="0.004812019526920247" />
+          <attvalue for="12" value="0.7540394973070018" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Impfstoff" id="22" weight="1.6666666666666665">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.6666666666666665" />
+          <attvalue for="11" value="0.008470774887504466" />
+          <attvalue for="12" value="0.6000000000000001" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Brasilien" id="23" weight="1.4833333333333334">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.4833333333333334" />
+          <attvalue for="11" value="0.008844667794981732" />
+          <attvalue for="12" value="0.6741573033707865" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Studie" id="24" weight="5.476190476190477">
+        <attvalues>
+          <attvalue for="9" value="20" />
+          <attvalue for="10" value="5.476190476190477" />
+          <attvalue for="11" value="0.019241641980227077" />
+          <attvalue for="12" value="0.18260869565217389" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Schweiz" id="25" weight="8.166666666666668">
+        <attvalues>
+          <attvalue for="9" value="30" />
+          <attvalue for="10" value="8.166666666666668" />
+          <attvalue for="11" value="0.016679598368379858" />
+          <attvalue for="12" value="0.12244897959183672" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Alltag" id="26" weight="1.569047619047619">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.569047619047619" />
+          <attvalue for="11" value="0.012843993455191197" />
+          <attvalue for="12" value="0.637329286798179" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="WHO" id="27" weight="1.7666666666666666">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.7666666666666666" />
+          <attvalue for="11" value="0.007934888736667254" />
+          <attvalue for="12" value="0.5660377358490566" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Coronavirus" id="28" weight="2.65">
+        <attvalues>
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="2.65" />
+          <attvalue for="11" value="0.010441371792003634" />
+          <attvalue for="12" value="0.37735849056603776" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Grossbritannien" id="29" weight="2.142857142857143">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="2.142857142857143" />
+          <attvalue for="11" value="0.007908968374388186" />
+          <attvalue for="12" value="0.4666666666666667" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Impfung" id="30" weight="1.5333333333333332">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.5333333333333332" />
+          <attvalue for="11" value="0.008072066222921748" />
+          <attvalue for="12" value="0.6521739130434783" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Corona" id="31" weight="2.242857142857143">
+        <attvalues>
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="2.242857142857143" />
+          <attvalue for="11" value="0.009847892263292893" />
+          <attvalue for="12" value="0.445859872611465" />
+        </attvalues>
+      </edge>
+      <edge source="Kind" target="Bundesrat" id="32" weight="0.6666666666666666">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.6666666666666666" />
+          <attvalue for="11" value="0.002572028711490421" />
+          <attvalue for="12" value="1.5" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="USA" id="33" weight="21.08095238095237">
+        <attvalues>
+          <attvalue for="9" value="80" />
+          <attvalue for="10" value="21.08095238095237" />
+          <attvalue for="11" value="0.06577070577715541" />
+          <attvalue for="12" value="0.04743618703410891" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Coronavirus" id="34" weight="8.142857142857142">
+        <attvalues>
+          <attvalue for="9" value="28" />
+          <attvalue for="10" value="8.142857142857142" />
+          <attvalue for="11" value="0.03496461623004132" />
+          <attvalue for="12" value="0.12280701754385966" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Virus" id="35" weight="4.250000000000001">
+        <attvalues>
+          <attvalue for="9" value="15" />
+          <attvalue for="10" value="4.250000000000001" />
+          <attvalue for="11" value="0.027575206696098305" />
+          <attvalue for="12" value="0.23529411764705876" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Wuhan" id="36" weight="9.709523809523807">
+        <attvalues>
+          <attvalue for="9" value="37" />
+          <attvalue for="10" value="9.709523809523807" />
+          <attvalue for="11" value="0.11512243630486751" />
+          <attvalue for="12" value="0.10299166257969596" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Corona" id="37" weight="1.5666666666666667">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.5666666666666667" />
+          <attvalue for="11" value="0.008244313594994465" />
+          <attvalue for="12" value="0.6382978723404256" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Maske" id="38" weight="1.0">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="1.0" />
+          <attvalue for="11" value="0.004405310091415434" />
+          <attvalue for="12" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Covid-19" id="39" weight="0.8928571428571428">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.8928571428571428" />
+          <attvalue for="11" value="0.007056030968028256" />
+          <attvalue for="12" value="1.12" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="WHO" id="40" weight="6.076190476190477">
+        <attvalues>
+          <attvalue for="9" value="19" />
+          <attvalue for="10" value="6.076190476190477" />
+          <attvalue for="11" value="0.036060987248029634" />
+          <attvalue for="12" value="0.16457680250783696" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Studie" id="41" weight="1.6166666666666667">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.6166666666666667" />
+          <attvalue for="11" value="0.008054217406444237" />
+          <attvalue for="12" value="0.6185567010309279" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Schweiz" id="42" weight="5.959523809523809">
+        <attvalues>
+          <attvalue for="9" value="17" />
+          <attvalue for="10" value="5.959523809523809" />
+          <attvalue for="11" value="0.011303851145124397" />
+          <attvalue for="12" value="0.16779864163004396" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Grossbritannien" id="43" weight="1.0833333333333333">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.0833333333333333" />
+          <attvalue for="11" value="0.008107486301374695" />
+          <attvalue for="12" value="0.9230769230769231" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Bundesrat" id="44" weight="0.8666666666666667">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.8666666666666667" />
+          <attvalue for="11" value="0.004101358410303801" />
+          <attvalue for="12" value="1.1538461538461537" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Brasilien" id="45" weight="0.7">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.7" />
+          <attvalue for="11" value="0.004533336055574468" />
+          <attvalue for="12" value="1.4285714285714286" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Quarantäne" id="46" weight="3.4000000000000004">
+        <attvalues>
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="3.4000000000000004" />
+          <attvalue for="11" value="0.01321715698147262" />
+          <attvalue for="12" value="0.2941176470588235" />
+        </attvalues>
+      </edge>
+      <edge source="China" target="Impfstoff" id="47" weight="1.5833333333333333">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.5833333333333333" />
+          <attvalue for="11" value="0.006753751167599683" />
+          <attvalue for="12" value="0.6315789473684211" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="Coronavirus" id="48" weight="2.5428571428571427">
+        <attvalues>
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="2.5428571428571427" />
+          <attvalue for="11" value="0.044170024943173486" />
+          <attvalue for="12" value="0.39325842696629215" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="Corona" id="49" weight="0.95">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.95" />
+          <attvalue for="11" value="0.01666377390145063" />
+          <attvalue for="12" value="1.0526315789473684" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="USA" id="50" weight="0.8500000000000001">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.8500000000000001" />
+          <attvalue for="11" value="0.011632134538046105" />
+          <attvalue for="12" value="1.176470588235294" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="Maske" id="51" weight="0.9166666666666666">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.9166666666666666" />
+          <attvalue for="11" value="0.02077648767169133" />
+          <attvalue for="12" value="1.090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="Virus" id="52" weight="1.0666666666666667">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.0666666666666667" />
+          <attvalue for="11" value="0.0260102435504942" />
+          <attvalue for="12" value="0.9375" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="Quarantäne" id="53" weight="0.5666666666666667">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.5666666666666667" />
+          <attvalue for="11" value="0.014025430902920225" />
+          <attvalue for="12" value="1.7647058823529411" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="Infektion" id="54" weight="0.9">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.9" />
+          <attvalue for="11" value="0.035455197425947084" />
+          <attvalue for="12" value="1.1111111111111112" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="Studie" id="55" weight="0.5095238095238095">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.5095238095238095" />
+          <attvalue for="11" value="0.01220965726263761" />
+          <attvalue for="12" value="1.9626168224299068" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="Grossbritannien" id="56" weight="0.9261904761904762">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.9261904761904762" />
+          <attvalue for="11" value="0.019118414560323944" />
+          <attvalue for="12" value="1.0796915167095116" />
+        </attvalues>
+      </edge>
+      <edge source="Ansteckung" target="WHO" id="57" weight="1.15">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.15" />
+          <attvalue for="11" value="0.02685350089254073" />
+          <attvalue for="12" value="0.8695652173913044" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Impfung" id="58" weight="6.3761904761904775">
+        <attvalues>
+          <attvalue for="9" value="26" />
+          <attvalue for="10" value="6.3761904761904775" />
+          <attvalue for="11" value="0.07600065297882952" />
+          <attvalue for="12" value="0.15683345780433156" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Corona" id="59" weight="1.4166666666666667">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.4166666666666667" />
+          <attvalue for="11" value="0.008558817971919848" />
+          <attvalue for="12" value="0.7058823529411764" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="USA" id="60" weight="1.8166666666666667">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.8166666666666667" />
+          <attvalue for="11" value="0.010455333513788597" />
+          <attvalue for="12" value="0.5504587155963303" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Schweiz" id="61" weight="2.3000000000000003">
+        <attvalues>
+          <attvalue for="9" value="9" />
+          <attvalue for="10" value="2.3000000000000003" />
+          <attvalue for="11" value="0.01087219801427538" />
+          <attvalue for="12" value="0.4347826086956521" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Coronavirus" id="62" weight="4.8690476190476195">
+        <attvalues>
+          <attvalue for="9" value="19" />
+          <attvalue for="10" value="4.8690476190476195" />
+          <attvalue for="11" value="0.043104406632320895" />
+          <attvalue for="12" value="0.20537897310513445" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Grossbritannien" id="63" weight="2.342857142857143">
+        <attvalues>
+          <attvalue for="9" value="8" />
+          <attvalue for="10" value="2.342857142857143" />
+          <attvalue for="11" value="0.01963913229994919" />
+          <attvalue for="12" value="0.4268292682926829" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Studie" id="64" weight="3.4166666666666665">
+        <attvalues>
+          <attvalue for="9" value="15" />
+          <attvalue for="10" value="3.4166666666666665" />
+          <attvalue for="11" value="0.03135551245127835" />
+          <attvalue for="12" value="0.29268292682926833" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="BAG" id="65" weight="5.283333333333334">
+        <attvalues>
+          <attvalue for="9" value="19" />
+          <attvalue for="10" value="5.283333333333334" />
+          <attvalue for="11" value="0.05039663695616254" />
+          <attvalue for="12" value="0.18927444794952678" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="WHO" id="66" weight="5.333333333333333">
+        <attvalues>
+          <attvalue for="9" value="16" />
+          <attvalue for="10" value="5.333333333333333" />
+          <attvalue for="11" value="0.05516978984647304" />
+          <attvalue for="12" value="0.1875" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Virus" id="67" weight="1.6166666666666665">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.6166666666666665" />
+          <attvalue for="11" value="0.020039002683654036" />
+          <attvalue for="12" value="0.6185567010309279" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Antikörper" id="68" weight="1.3428571428571427">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.3428571428571427" />
+          <attvalue for="11" value="0.02860062779067008" />
+          <attvalue for="12" value="0.7446808510638299" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Covid-19" id="69" weight="1.85">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.85" />
+          <attvalue for="11" value="0.02563821643524991" />
+          <attvalue for="12" value="0.5405405405405405" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Sars-CoV-2" id="70" weight="1.8095238095238093">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.8095238095238093" />
+          <attvalue for="11" value="0.030591547499484666" />
+          <attvalue for="12" value="0.5526315789473685" />
+        </attvalues>
+      </edge>
+      <edge source="Impfstoff" target="Brasilien" id="71" weight="1.0333333333333332">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="1.0333333333333332" />
+          <attvalue for="11" value="0.008235979369505151" />
+          <attvalue for="12" value="0.9677419354838711" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Corona" id="72" weight="8.700000000000001">
+        <attvalues>
+          <attvalue for="9" value="32" />
+          <attvalue for="10" value="8.700000000000001" />
+          <attvalue for="11" value="0.05063950445056406" />
+          <attvalue for="12" value="0.11494252873563217" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Infektion" id="73" weight="6.242857142857143">
+        <attvalues>
+          <attvalue for="9" value="26" />
+          <attvalue for="10" value="6.242857142857143" />
+          <attvalue for="11" value="0.08754258376600958" />
+          <attvalue for="12" value="0.16018306636155608" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="BAG" id="74" weight="5.242857142857144">
+        <attvalues>
+          <attvalue for="9" value="20" />
+          <attvalue for="10" value="5.242857142857144" />
+          <attvalue for="11" value="0.03923409335826711" />
+          <attvalue for="12" value="0.19073569482288824" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Impfung" id="75" weight="4.6000000000000005">
+        <attvalues>
+          <attvalue for="9" value="16" />
+          <attvalue for="10" value="4.6000000000000005" />
+          <attvalue for="11" value="0.03458992564873747" />
+          <attvalue for="12" value="0.21739130434782605" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Schweiz" id="76" weight="4.726190476190477">
+        <attvalues>
+          <attvalue for="9" value="18" />
+          <attvalue for="10" value="4.726190476190477" />
+          <attvalue for="11" value="0.016081739369198603" />
+          <attvalue for="12" value="0.21158690176322414" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Quarantäne" id="77" weight="10.819047619047616">
+        <attvalues>
+          <attvalue for="9" value="37" />
+          <attvalue for="10" value="10.819047619047616" />
+          <attvalue for="11" value="0.06570868532118676" />
+          <attvalue for="12" value="0.09242957746478876" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Virus" id="78" weight="13.628571428571425">
+        <attvalues>
+          <attvalue for="9" value="56" />
+          <attvalue for="10" value="13.628571428571425" />
+          <attvalue for="11" value="0.1383243220109629" />
+          <attvalue for="12" value="0.07337526205450735" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Wuhan" id="79" weight="4.352380952380953">
+        <attvalues>
+          <attvalue for="9" value="16" />
+          <attvalue for="10" value="4.352380952380953" />
+          <attvalue for="11" value="0.06689000620906511" />
+          <attvalue for="12" value="0.2297592997811816" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Covid-19" id="80" weight="5.800000000000001">
+        <attvalues>
+          <attvalue for="9" value="20" />
+          <attvalue for="10" value="5.800000000000001" />
+          <attvalue for="11" value="0.06320511486598308" />
+          <attvalue for="12" value="0.17241379310344826" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Brasilien" id="81" weight="4.033333333333333">
+        <attvalues>
+          <attvalue for="9" value="15" />
+          <attvalue for="10" value="4.033333333333333" />
+          <attvalue for="11" value="0.03045586400665506" />
+          <attvalue for="12" value="0.24793388429752067" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Bundesrat" id="82" weight="3.126190476190476">
+        <attvalues>
+          <attvalue for="9" value="12" />
+          <attvalue for="10" value="3.126190476190476" />
+          <attvalue for="11" value="0.016532250747195238" />
+          <attvalue for="12" value="0.31987814166031986" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Sars-CoV-2" id="83" weight="4.916666666666667">
+        <attvalues>
+          <attvalue for="9" value="17" />
+          <attvalue for="10" value="4.916666666666667" />
+          <attvalue for="11" value="0.06410394953716365" />
+          <attvalue for="12" value="0.20338983050847456" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="WHO" id="84" weight="3.3833333333333337">
+        <attvalues>
+          <attvalue for="9" value="12" />
+          <attvalue for="10" value="3.3833333333333337" />
+          <attvalue for="11" value="0.030601890949264438" />
+          <attvalue for="12" value="0.29556650246305416" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Grossbritannien" id="85" weight="2.992857142857143">
+        <attvalues>
+          <attvalue for="9" value="12" />
+          <attvalue for="10" value="2.992857142857143" />
+          <attvalue for="11" value="0.021787089878488746" />
+          <attvalue for="12" value="0.3341288782816229" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Studie" id="86" weight="3.9833333333333334">
+        <attvalues>
+          <attvalue for="9" value="13" />
+          <attvalue for="10" value="3.9833333333333334" />
+          <attvalue for="11" value="0.02009794560024074" />
+          <attvalue for="12" value="0.2510460251046025" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="USA" id="87" weight="2.776190476190476">
+        <attvalues>
+          <attvalue for="9" value="12" />
+          <attvalue for="10" value="2.776190476190476" />
+          <attvalue for="11" value="0.013255825155346434" />
+          <attvalue for="12" value="0.3602058319039451" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Antikörper" id="88" weight="3.3333333333333335">
+        <attvalues>
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="3.3333333333333335" />
+          <attvalue for="11" value="0.0528811930808627" />
+          <attvalue for="12" value="0.3" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Maske" id="89" weight="2.7428571428571433">
+        <attvalues>
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="2.7428571428571433" />
+          <attvalue for="11" value="0.019730506541838066" />
+          <attvalue for="12" value="0.36458333333333326" />
+        </attvalues>
+      </edge>
+      <edge source="Coronavirus" target="Alltag" id="90" weight="8.166666666666668">
+        <attvalues>
+          <attvalue for="9" value="14" />
+          <attvalue for="10" value="8.166666666666668" />
+          <attvalue for="11" value="0.04127872279339956" />
+          <attvalue for="12" value="0.12244897959183672" />
+        </attvalues>
+      </edge>
+      <edge source="Wuhan" target="Virus" id="91" weight="4.126190476190477">
+        <attvalues>
+          <attvalue for="9" value="16" />
+          <attvalue for="10" value="4.126190476190477" />
+          <attvalue for="11" value="0.09847319278346618" />
+          <attvalue for="12" value="0.2423542989036353" />
+        </attvalues>
+      </edge>
+      <edge source="Wuhan" target="Corona" id="92" weight="0.95">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.95" />
+          <attvalue for="11" value="0.015772007446912796" />
+          <attvalue for="12" value="1.0526315789473684" />
+        </attvalues>
+      </edge>
+      <edge source="Wuhan" target="WHO" id="93" weight="3.742857142857143">
+        <attvalues>
+          <attvalue for="9" value="12" />
+          <attvalue for="10" value="3.742857142857143" />
+          <attvalue for="11" value="0.07624928516630233" />
+          <attvalue for="12" value="0.26717557251908397" />
+        </attvalues>
+      </edge>
+      <edge source="Wuhan" target="Sars-CoV-2" id="94" weight="0.7">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.7" />
+          <attvalue for="11" value="0.02818672605010608" />
+          <attvalue for="12" value="1.4285714285714286" />
+        </attvalues>
+      </edge>
+      <edge source="Wuhan" target="Quarantäne" id="95" weight="0.5928571428571429">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.5928571428571429" />
+          <attvalue for="11" value="0.013274856101339787" />
+          <attvalue for="12" value="1.6867469879518073" />
+        </attvalues>
+      </edge>
+      <edge source="Brasilien" target="WHO" id="96" weight="1.1333333333333333">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.1333333333333333" />
+          <attvalue for="11" value="0.015429894148388402" />
+          <attvalue for="12" value="0.8823529411764706" />
+        </attvalues>
+      </edge>
+      <edge source="Brasilien" target="Infektion" id="97" weight="1.0166666666666666">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.0166666666666666" />
+          <attvalue for="11" value="0.020372388147146193" />
+          <attvalue for="12" value="0.9836065573770493" />
+        </attvalues>
+      </edge>
+      <edge source="Brasilien" target="USA" id="98" weight="1.3833333333333333">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.3833333333333333" />
+          <attvalue for="11" value="0.009357277008466645" />
+          <attvalue for="12" value="0.7228915662650602" />
+        </attvalues>
+      </edge>
+      <edge source="Brasilien" target="Schweiz" id="99" weight="0.65">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.65" />
+          <attvalue for="11" value="0.003243453636248832" />
+          <attvalue for="12" value="1.5384615384615383" />
+        </attvalues>
+      </edge>
+      <edge source="Brasilien" target="Virus" id="100" weight="1.7095238095238094">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.7095238095238094" />
+          <attvalue for="11" value="0.020923507475227292" />
+          <attvalue for="12" value="0.584958217270195" />
+        </attvalues>
+      </edge>
+      <edge source="Brasilien" target="Corona" id="101" weight="2.2333333333333334">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="2.2333333333333334" />
+          <attvalue for="11" value="0.011489910463785332" />
+          <attvalue for="12" value="0.44776119402985076" />
+        </attvalues>
+      </edge>
+      <edge source="Brasilien" target="Grossbritannien" id="102" weight="0.8166666666666667">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.8166666666666667" />
+          <attvalue for="11" value="0.008788280206183432" />
+          <attvalue for="12" value="1.2244897959183674" />
+        </attvalues>
+      </edge>
+      <edge source="Brasilien" target="Covid-19" id="103" weight="0.8428571428571429">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.8428571428571429" />
+          <attvalue for="11" value="0.01529706618931336" />
+          <attvalue for="12" value="1.1864406779661016" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="Grossbritannien" id="104" weight="2.616666666666667">
+        <attvalues>
+          <attvalue for="9" value="11" />
+          <attvalue for="10" value="2.616666666666667" />
+          <attvalue for="11" value="0.021138685521682517" />
+          <attvalue for="12" value="0.3821656050955413" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="Corona" id="105" weight="6.792857142857144">
+        <attvalues>
+          <attvalue for="9" value="26" />
+          <attvalue for="10" value="6.792857142857144" />
+          <attvalue for="11" value="0.043549194891701594" />
+          <attvalue for="12" value="0.1472134595162986" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="Virus" id="106" weight="2.416666666666667">
+        <attvalues>
+          <attvalue for="9" value="8" />
+          <attvalue for="10" value="2.416666666666667" />
+          <attvalue for="11" value="0.020915479424640084" />
+          <attvalue for="12" value="0.4137931034482758" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="Covid-19" id="107" weight="1.6595238095238094">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.6595238095238094" />
+          <attvalue for="11" value="0.02341464528954235" />
+          <attvalue for="12" value="0.6025824964131995" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="BAG" id="108" weight="4.433333333333334">
+        <attvalues>
+          <attvalue for="9" value="17" />
+          <attvalue for="10" value="4.433333333333334" />
+          <attvalue for="11" value="0.03529798064196933" />
+          <attvalue for="12" value="0.22556390977443608" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="Impfung" id="109" weight="0.6666666666666666">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.6666666666666666" />
+          <attvalue for="11" value="0.006864647076094955" />
+          <attvalue for="12" value="1.5" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="Schweiz" id="110" weight="2.6857142857142855">
+        <attvalues>
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="2.6857142857142855" />
+          <attvalue for="11" value="0.009456443410965389" />
+          <attvalue for="12" value="0.37234042553191493" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="Sars-CoV-2" id="111" weight="0.95">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.95" />
+          <attvalue for="11" value="0.011973591433057405" />
+          <attvalue for="12" value="1.0526315789473684" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="Bundesrat" id="112" weight="1.9333333333333331">
+        <attvalues>
+          <attvalue for="9" value="8" />
+          <attvalue for="10" value="1.9333333333333331" />
+          <attvalue for="11" value="0.011665625718036943" />
+          <attvalue for="12" value="0.5172413793103449" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="Alltag" id="113" weight="0.95">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.95" />
+          <attvalue for="11" value="0.00936239120542023" />
+          <attvalue for="12" value="1.0526315789473684" />
+        </attvalues>
+      </edge>
+      <edge source="Quarantäne" target="USA" id="114" weight="0.6428571428571428">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.6428571428571428" />
+          <attvalue for="11" value="0.0035076325331620064" />
+          <attvalue for="12" value="1.5555555555555558" />
+        </attvalues>
+      </edge>
+      <edge source="Antikörper" target="Infektion" id="115" weight="1.15">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.15" />
+          <attvalue for="11" value="0.05305954499725111" />
+          <attvalue for="12" value="0.8695652173913044" />
+        </attvalues>
+      </edge>
+      <edge source="Antikörper" target="Virus" id="116" weight="1.1999999999999997">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.1999999999999997" />
+          <attvalue for="11" value="0.03892494720807615" />
+          <attvalue for="12" value="0.8333333333333335" />
+        </attvalues>
+      </edge>
+      <edge source="Antikörper" target="Studie" id="117" weight="1.3666666666666667">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.3666666666666667" />
+          <attvalue for="11" value="0.029235267310234306" />
+          <attvalue for="12" value="0.7317073170731707" />
+        </attvalues>
+      </edge>
+      <edge source="Antikörper" target="Covid-19" id="118" weight="1.6666666666666665">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="1.6666666666666665" />
+          <attvalue for="11" value="0.029880715233359844" />
+          <attvalue for="12" value="0.6000000000000001" />
+        </attvalues>
+      </edge>
+      <edge source="Antikörper" target="Sars-CoV-2" id="119" weight="3.3095238095238093">
+        <attvalues>
+          <attvalue for="9" value="9" />
+          <attvalue for="10" value="3.3095238095238093" />
+          <attvalue for="11" value="0.10696110492184388" />
+          <attvalue for="12" value="0.302158273381295" />
+        </attvalues>
+      </edge>
+      <edge source="Antikörper" target="Impfung" id="120" weight="1.8333333333333333">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.8333333333333333" />
+          <attvalue for="11" value="0.04769525669923911" />
+          <attvalue for="12" value="0.5454545454545455" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="Impfung" id="121" weight="7.242857142857144">
+        <attvalues>
+          <attvalue for="9" value="25" />
+          <attvalue for="10" value="7.242857142857144" />
+          <attvalue for="11" value="0.06319017232861078" />
+          <attvalue for="12" value="0.1380670611439842" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="Schweiz" id="122" weight="5.600000000000001">
+        <attvalues>
+          <attvalue for="9" value="22" />
+          <attvalue for="10" value="5.600000000000001" />
+          <attvalue for="11" value="0.02298069084725191" />
+          <attvalue for="12" value="0.17857142857142852" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="Bundesrat" id="123" weight="2.5">
+        <attvalues>
+          <attvalue for="9" value="11" />
+          <attvalue for="10" value="2.5" />
+          <attvalue for="11" value="0.01771835129467757" />
+          <attvalue for="12" value="0.4" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="Sars-CoV-2" id="124" weight="0.8333333333333333">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.8333333333333333" />
+          <attvalue for="11" value="0.01322625849795648" />
+          <attvalue for="12" value="1.2000000000000002" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="WHO" id="125" weight="1.2595238095238095">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.2595238095238095" />
+          <attvalue for="11" value="0.01788949795199996" />
+          <attvalue for="12" value="0.7939508506616257" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="Corona" id="126" weight="3.0500000000000003">
+        <attvalues>
+          <attvalue for="9" value="12" />
+          <attvalue for="10" value="3.0500000000000003" />
+          <attvalue for="11" value="0.02220243463044316" />
+          <attvalue for="12" value="0.32786885245901637" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="Infektion" id="127" weight="0.6166666666666667">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.6166666666666667" />
+          <attvalue for="11" value="0.01180992534786072" />
+          <attvalue for="12" value="1.6216216216216215" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="Virus" id="128" weight="1.9333333333333333">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.9333333333333333" />
+          <attvalue for="11" value="0.02021568437902677" />
+          <attvalue for="12" value="0.5172413793103449" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="Grossbritannien" id="129" weight="1.0666666666666667">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.0666666666666667" />
+          <attvalue for="11" value="0.008490980735089334" />
+          <attvalue for="12" value="0.9375" />
+        </attvalues>
+      </edge>
+      <edge source="BAG" target="Maske" id="130" weight="2.876190476190476">
+        <attvalues>
+          <attvalue for="9" value="11" />
+          <attvalue for="10" value="2.876190476190476" />
+          <attvalue for="11" value="0.025375277799209315" />
+          <attvalue for="12" value="0.347682119205298" />
+        </attvalues>
+      </edge>
+      <edge source="Sars-CoV-2" target="Impfung" id="131" weight="0.9166666666666666">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.9166666666666666" />
+          <attvalue for="11" value="0.014575821017375978" />
+          <attvalue for="12" value="1.090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="Sars-CoV-2" target="Covid-19" id="132" weight="1.3166666666666667">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.3166666666666667" />
+          <attvalue for="11" value="0.03551193685794601" />
+          <attvalue for="12" value="0.759493670886076" />
+        </attvalues>
+      </edge>
+      <edge source="Sars-CoV-2" target="WHO" id="133" weight="1.95">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.95" />
+          <attvalue for="11" value="0.040118730633314316" />
+          <attvalue for="12" value="0.5128205128205129" />
+        </attvalues>
+      </edge>
+      <edge source="Sars-CoV-2" target="Grossbritannien" id="134" weight="1.2833333333333332">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.2833333333333332" />
+          <attvalue for="11" value="0.016321501020369524" />
+          <attvalue for="12" value="0.7792207792207793" />
+        </attvalues>
+      </edge>
+      <edge source="Sars-CoV-2" target="Virus" id="135" weight="5.733333333333333">
+        <attvalues>
+          <attvalue for="9" value="17" />
+          <attvalue for="10" value="5.733333333333333" />
+          <attvalue for="11" value="0.09437165488107271" />
+          <attvalue for="12" value="0.1744186046511628" />
+        </attvalues>
+      </edge>
+      <edge source="Sars-CoV-2" target="Infektion" id="136" weight="0.7928571428571429">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.7928571428571429" />
+          <attvalue for="11" value="0.03026830698430012" />
+          <attvalue for="12" value="1.2612612612612613" />
+        </attvalues>
+      </edge>
+      <edge source="Sars-CoV-2" target="Maske" id="137" weight="1.3333333333333333">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="1.3333333333333333" />
+          <attvalue for="11" value="0.013302755714781109" />
+          <attvalue for="12" value="0.75" />
+        </attvalues>
+      </edge>
+      <edge source="Impfung" target="Schweiz" id="138" weight="1.2">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.2" />
+          <attvalue for="11" value="0.005755809666205565" />
+          <attvalue for="12" value="0.8333333333333334" />
+        </attvalues>
+      </edge>
+      <edge source="Impfung" target="Infektion" id="139" weight="1.65">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.65" />
+          <attvalue for="11" value="0.030368263427864643" />
+          <attvalue for="12" value="0.6060606060606061" />
+        </attvalues>
+      </edge>
+      <edge source="Impfung" target="Studie" id="140" weight="3.233333333333334">
+        <attvalues>
+          <attvalue for="9" value="13" />
+          <attvalue for="10" value="3.233333333333334" />
+          <attvalue for="11" value="0.025895695039174986" />
+          <attvalue for="12" value="0.3092783505154639" />
+        </attvalues>
+      </edge>
+      <edge source="Impfung" target="Covid-19" id="141" weight="3.216666666666667">
+        <attvalues>
+          <attvalue for="9" value="12" />
+          <attvalue for="10" value="3.216666666666667" />
+          <attvalue for="11" value="0.04886291600269585" />
+          <attvalue for="12" value="0.31088082901554404" />
+        </attvalues>
+      </edge>
+      <edge source="Impfung" target="Corona" id="142" weight="5.433333333333334">
+        <attvalues>
+          <attvalue for="9" value="16" />
+          <attvalue for="10" value="5.433333333333334" />
+          <attvalue for="11" value="0.03262386092265678" />
+          <attvalue for="12" value="0.18404907975460122" />
+        </attvalues>
+      </edge>
+      <edge source="Impfung" target="USA" id="143" weight="2.0833333333333335">
+        <attvalues>
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="2.0833333333333335" />
+          <attvalue for="11" value="0.01423316311955801" />
+          <attvalue for="12" value="0.48" />
+        </attvalues>
+      </edge>
+      <edge source="Impfung" target="Bundesrat" id="144" weight="0.7">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.7" />
+          <attvalue for="11" value="0.005325346831163338" />
+          <attvalue for="12" value="1.4285714285714286" />
+        </attvalues>
+      </edge>
+      <edge source="Impfung" target="WHO" id="145" weight="1.1428571428571428">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.1428571428571428" />
+          <attvalue for="11" value="0.013143254397019044" />
+          <attvalue for="12" value="0.875" />
+        </attvalues>
+      </edge>
+      <edge source="Covid-19" target="Corona" id="146" weight="3.500000000000001">
+        <attvalues>
+          <attvalue for="9" value="14" />
+          <attvalue for="10" value="3.500000000000001" />
+          <attvalue for="11" value="0.041728809380790016" />
+          <attvalue for="12" value="0.28571428571428564" />
+        </attvalues>
+      </edge>
+      <edge source="Covid-19" target="WHO" id="147" weight="2.15">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="2.15" />
+          <attvalue for="11" value="0.028819520885211745" />
+          <attvalue for="12" value="0.46511627906976744" />
+        </attvalues>
+      </edge>
+      <edge source="Covid-19" target="Schweiz" id="148" weight="1.0928571428571427">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.0928571428571427" />
+          <attvalue for="11" value="0.0067311457523188895" />
+          <attvalue for="12" value="0.9150326797385622" />
+        </attvalues>
+      </edge>
+      <edge source="Covid-19" target="Studie" id="149" weight="3.2833333333333328">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="3.2833333333333328" />
+          <attvalue for="11" value="0.020383316269592854" />
+          <attvalue for="12" value="0.30456852791878175" />
+        </attvalues>
+      </edge>
+      <edge source="Covid-19" target="USA" id="150" weight="0.6761904761904762">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.6761904761904762" />
+          <attvalue for="11" value="0.006241877839323593" />
+          <attvalue for="12" value="1.4788732394366195" />
+        </attvalues>
+      </edge>
+      <edge source="Covid-19" target="Infektion" id="151" weight="0.6000000000000001">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.6000000000000001" />
+          <attvalue for="11" value="0.019025485853694037" />
+          <attvalue for="12" value="1.6666666666666665" />
+        </attvalues>
+      </edge>
+      <edge source="Alltag" target="Schweiz" id="152" weight="1.119047619047619">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.119047619047619" />
+          <attvalue for="11" value="0.009420115767340054" />
+          <attvalue for="12" value="0.8936170212765957" />
+        </attvalues>
+      </edge>
+      <edge source="Alltag" target="Corona" id="153" weight="1.3666666666666665">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.3666666666666665" />
+          <attvalue for="11" value="0.013904454282360876" />
+          <attvalue for="12" value="0.7317073170731708" />
+        </attvalues>
+      </edge>
+      <edge source="Alltag" target="Maske" id="154" weight="1.0">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="1.0" />
+          <attvalue for="11" value="0.010401691406311682" />
+          <attvalue for="12" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="Infektion" target="Corona" id="155" weight="3.083333333333334">
+        <attvalues>
+          <attvalue for="9" value="11" />
+          <attvalue for="10" value="3.083333333333334" />
+          <attvalue for="11" value="0.03493207839289148" />
+          <attvalue for="12" value="0.3243243243243243" />
+        </attvalues>
+      </edge>
+      <edge source="Infektion" target="USA" id="156" weight="1.9">
+        <attvalues>
+          <attvalue for="9" value="8" />
+          <attvalue for="10" value="1.9" />
+          <attvalue for="11" value="0.017734043940858906" />
+          <attvalue for="12" value="0.5263157894736842" />
+        </attvalues>
+      </edge>
+      <edge source="Infektion" target="WHO" id="157" weight="3.6833333333333336">
+        <attvalues>
+          <attvalue for="9" value="13" />
+          <attvalue for="10" value="3.6833333333333336" />
+          <attvalue for="11" value="0.0665277202786361" />
+          <attvalue for="12" value="0.27149321266968324" />
+        </attvalues>
+      </edge>
+      <edge source="Infektion" target="Virus" id="158" weight="1.5166666666666666">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.5166666666666666" />
+          <attvalue for="11" value="0.034697711796762676" />
+          <attvalue for="12" value="0.6593406593406593" />
+        </attvalues>
+      </edge>
+      <edge source="Infektion" target="Studie" id="159" weight="0.7">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.7" />
+          <attvalue for="11" value="0.009307259888124251" />
+          <attvalue for="12" value="1.4285714285714286" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="Schweiz" id="160" weight="11.111904761904764">
+        <attvalues>
+          <attvalue for="9" value="43" />
+          <attvalue for="10" value="11.111904761904764" />
+          <attvalue for="11" value="0.025293023681803157" />
+          <attvalue for="12" value="0.08999357188772229" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="Corona" id="161" weight="1.8666666666666667">
+        <attvalues>
+          <attvalue for="9" value="8" />
+          <attvalue for="10" value="1.8666666666666667" />
+          <attvalue for="11" value="0.008334916177129972" />
+          <attvalue for="12" value="0.5357142857142857" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="WHO" id="162" weight="1.9166666666666667">
+        <attvalues>
+          <attvalue for="9" value="9" />
+          <attvalue for="10" value="1.9166666666666667" />
+          <attvalue for="11" value="0.015110586015279438" />
+          <attvalue for="12" value="0.5217391304347826" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="Studie" id="163" weight="1.4833333333333334">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.4833333333333334" />
+          <attvalue for="11" value="0.006107048165524593" />
+          <attvalue for="12" value="0.6741573033707865" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="Bundesrat" id="164" weight="2.0666666666666664">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="2.0666666666666664" />
+          <attvalue for="11" value="0.005442190862340944" />
+          <attvalue for="12" value="0.48387096774193555" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="Grossbritannien" id="165" weight="1.6833333333333333">
+        <attvalues>
+          <attvalue for="9" value="8" />
+          <attvalue for="10" value="1.6833333333333333" />
+          <attvalue for="11" value="0.009562682723752592" />
+          <attvalue for="12" value="0.594059405940594" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="Virus" id="166" weight="0.5666666666666667">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.5666666666666667" />
+          <attvalue for="11" value="0.00487869376909045" />
+          <attvalue for="12" value="1.7647058823529411" />
+        </attvalues>
+      </edge>
+      <edge source="WHO" target="Corona" id="167" weight="0.75">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.75" />
+          <attvalue for="11" value="0.007215625760788186" />
+          <attvalue for="12" value="1.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="WHO" target="Virus" id="168" weight="2.15">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="2.15" />
+          <attvalue for="11" value="0.022525531673348337" />
+          <attvalue for="12" value="0.46511627906976744" />
+        </attvalues>
+      </edge>
+      <edge source="WHO" target="Studie" id="169" weight="1.6666666666666665">
+        <attvalues>
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1.6666666666666665" />
+          <attvalue for="11" value="0.011748748178828155" />
+          <attvalue for="12" value="0.6000000000000001" />
+        </attvalues>
+      </edge>
+      <edge source="Schweiz" target="Bundesrat" id="170" weight="8.092857142857143">
+        <attvalues>
+          <attvalue for="9" value="31" />
+          <attvalue for="10" value="8.092857142857143" />
+          <attvalue for="11" value="0.022741505167378898" />
+          <attvalue for="12" value="0.12356575463371579" />
+        </attvalues>
+      </edge>
+      <edge source="Schweiz" target="Corona" id="171" weight="3.283333333333333">
+        <attvalues>
+          <attvalue for="9" value="11" />
+          <attvalue for="10" value="3.283333333333333" />
+          <attvalue for="11" value="0.009269129034423366" />
+          <attvalue for="12" value="0.30456852791878175" />
+        </attvalues>
+      </edge>
+      <edge source="Schweiz" target="Virus" id="172" weight="1.2666666666666666">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="1.2666666666666666" />
+          <attvalue for="11" value="0.007891663298933564" />
+          <attvalue for="12" value="0.7894736842105263" />
+        </attvalues>
+      </edge>
+      <edge source="Schweiz" target="Studie" id="173" weight="4.0">
+        <attvalues>
+          <attvalue for="9" value="12" />
+          <attvalue for="10" value="4.0" />
+          <attvalue for="11" value="0.009878621236289457" />
+          <attvalue for="12" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Schweiz" target="Grossbritannien" id="174" weight="2.5500000000000003">
+        <attvalues>
+          <attvalue for="9" value="9" />
+          <attvalue for="10" value="2.5500000000000003" />
+          <attvalue for="11" value="0.008700961809139164" />
+          <attvalue for="12" value="0.392156862745098" />
+        </attvalues>
+      </edge>
+      <edge source="Grossbritannien" target="Corona" id="175" weight="1.9833333333333332">
+        <attvalues>
+          <attvalue for="9" value="8" />
+          <attvalue for="10" value="1.9833333333333332" />
+          <attvalue for="11" value="0.013699152316259915" />
+          <attvalue for="12" value="0.504201680672269" />
+        </attvalues>
+      </edge>
+      <edge source="Grossbritannien" target="Virus" id="176" weight="1.8666666666666665">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.8666666666666665" />
+          <attvalue for="11" value="0.018709957540376933" />
+          <attvalue for="12" value="0.5357142857142858" />
+        </attvalues>
+      </edge>
+      <edge source="Grossbritannien" target="Studie" id="177" weight="0.9261904761904762">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.9261904761904762" />
+          <attvalue for="11" value="0.006691639623348508" />
+          <attvalue for="12" value="1.0796915167095116" />
+        </attvalues>
+      </edge>
+      <edge source="Maske" target="Bundesrat" id="178" weight="1.6666666666666665">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="1.6666666666666665" />
+          <attvalue for="11" value="0.006480301672841013" />
+          <attvalue for="12" value="0.6000000000000001" />
+        </attvalues>
+      </edge>
+      <edge source="Maske" target="Corona" id="179" weight="1.8666666666666665">
+        <attvalues>
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.8666666666666665" />
+          <attvalue for="11" value="0.013026327825153698" />
+          <attvalue for="12" value="0.5357142857142858" />
+        </attvalues>
+      </edge>
+      <edge source="Maske" target="Studie" id="180" weight="0.9166666666666666">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.9166666666666666" />
+          <attvalue for="11" value="0.005453986562244487" />
+          <attvalue for="12" value="1.090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="Maske" target="Virus" id="181" weight="0.8333333333333333">
+        <attvalues>
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0.8333333333333333" />
+          <attvalue for="11" value="0.008713974259490576" />
+          <attvalue for="12" value="1.2000000000000002" />
+        </attvalues>
+      </edge>
+      <edge source="Studie" target="Virus" id="182" weight="2.5666666666666664">
+        <attvalues>
+          <attvalue for="9" value="11" />
+          <attvalue for="10" value="2.5666666666666664" />
+          <attvalue for="11" value="0.025035587206627026" />
+          <attvalue for="12" value="0.38961038961038963" />
+        </attvalues>
+      </edge>
+      <edge source="Studie" target="Corona" id="183" weight="2.3666666666666667">
+        <attvalues>
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="2.3666666666666667" />
+          <attvalue for="11" value="0.008748735625668302" />
+          <attvalue for="12" value="0.4225352112676056" />
+        </attvalues>
+      </edge>
+      <edge source="Bundesrat" target="Corona" id="184" weight="0.8500000000000001">
+        <attvalues>
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0.8500000000000001" />
+          <attvalue for="11" value="0.00519752345034478" />
+          <attvalue for="12" value="1.176470588235294" />
+        </attvalues>
+      </edge>
+      <edge source="Corona" target="Virus" id="185" weight="5.826190476190476">
+        <attvalues>
+          <attvalue for="9" value="21" />
+          <attvalue for="10" value="5.826190476190476" />
+          <attvalue for="11" value="0.048923277791916395" />
+          <attvalue for="12" value="0.17163874131589701" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

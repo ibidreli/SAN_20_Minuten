@@ -580,8 +580,11 @@ def _clustering_werte(graph: nx.Graph) -> dict:
 # --------------------------------------------------------------------------
 
 
-def exportieren(graph: nx.Graph, pfad: str | Path) -> list[Path]:
-    """Schreibt `<pfad>.gexf` (für Gephi) und Knoten-/Kantenlisten als CSV."""
+def exportieren(graph: nx.Graph, pfad: str | Path, *, csv: bool = True) -> list[Path]:
+    """Schreibt `<pfad>.gexf` (für Gephi) und, mit `csv`, Knoten-/Kantenlisten als CSV.
+
+    Ein Knotenattribut `viz` (Farbe, Grösse, Position) übernimmt Gephi direkt.
+    """
     pfad = Path(pfad)
     pfad.parent.mkdir(parents=True, exist_ok=True)
     sauber = nx.Graph()
@@ -589,13 +592,14 @@ def exportieren(graph: nx.Graph, pfad: str | Path) -> list[Path]:
         sauber.add_node(knoten, label=str(knoten), **_gexf_werte(daten))
     for a, b, daten in graph.edges(data=True):
         sauber.add_edge(a, b, **_gexf_werte(daten))
-    dateien = [
-        pfad.with_suffix(".gexf"),
-        pfad.with_name(pfad.name + "_knoten.csv"),
-        pfad.with_name(pfad.name + "_kanten.csv"),
-    ]
+    dateien = [pfad.with_name(pfad.name + ".gexf")]
     nx.write_gexf(sauber, dateien[0])
-    knoten = pd.DataFrame.from_dict(dict(graph.nodes(data=True)), orient="index")
+    if not csv:
+        return dateien
+    dateien += [pfad.with_name(pfad.name + "_knoten.csv"), pfad.with_name(pfad.name + "_kanten.csv")]
+    knoten = pd.DataFrame.from_dict(
+        {k: {s: w for s, w in d.items() if s != "viz"} for k, d in graph.nodes(data=True)}, orient="index"
+    )
     knoten.index.name = "id"
     knoten.to_csv(dateien[1], encoding="utf-8")
     kanten = nx.to_pandas_edgelist(graph, source="quelle", target="ziel")
